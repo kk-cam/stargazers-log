@@ -12,3 +12,7 @@ li {
   padding: 0.5rem 0;
   border-bottom: 1px solid #ddd;
 }
+
+a {
+  color: #0969da;
+}
